@@ -1,0 +1,12 @@
+name = "portfolio-1.21.1-1.6.0-neoforge"
+filename = "portfolio-1.21.1-1.6.0-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2k6aLirX/versions/UAqcjhgj/portfolio-1.21.1-1.6.0-neoforge.jar"
+hash-format = "sha512"
+hash = "e8a09b24e8251ba505023b2228b9b033a45d6f6bbd18ef03bc63875f71c2ffea58bf579799d231450db6acc7c7087a6880d73c339d7bd4127079f2c049109779"
+
+[update.modrinth]
+mod-id = "2k6aLirX"
+version = "UAqcjhgj"

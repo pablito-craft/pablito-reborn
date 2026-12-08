@@ -1,0 +1,12 @@
+name = "framework-neoforge-1.21.1-0.13.11"
+filename = "framework-neoforge-1.21.1-0.13.11.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar"
+hash-format = "sha1"
+hash = "e46eb138fbb13a12f37154fb4ec407d64b326475"
+
+[update.curseforge]
+project-id = 549225
+file-id = 7530361

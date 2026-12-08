@@ -1,0 +1,12 @@
+name = "ls_spooky_paintings-2.1.1-neoforge-1.21.1"
+filename = "ls_spooky_paintings-2.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zO2AAKf6/versions/HuTH6xjY/ls_spooky_paintings-2.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "cc0f9e426cff5e1be2cf30f1ab0615fb7a02ad451424c633e13ade2d8e5b780f52c24360fd612cf4ea47771a1c25c0f19346e79e0136abfd32858f46941baacd"
+
+[update.modrinth]
+mod-id = "zO2AAKf6"
+version = "HuTH6xjY"

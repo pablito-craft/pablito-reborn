@@ -1,0 +1,12 @@
+name = "nerb-neoforge-0.6.2.1+1.21.1"
+filename = "nerb-neoforge-0.6.2.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26"
+
+[update.modrinth]
+mod-id = "bQh7xzFq"
+version = "xYoXxIVs"
