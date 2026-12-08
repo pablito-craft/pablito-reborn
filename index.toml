@@ -5,6 +5,14 @@ file = "icon.png"
 hash = "89e540ca43790a23aba45a4605355802f080bc4cb7a3039cb40e16ab4890b456"
 
 [[files]]
+file = "mod-groups.json"
+hash = "03916f2ee31eb3c593cc8fab7dcc2b35ba930cb4f5c3652bfe059dadcffe270f"
+
+[[files]]
+file = "modpack-metadata.json"
+hash = "000d0ee53357dc4f4531cdff19c673077ab195c59e8b53a21b3ff461dddc1741"
+
+[[files]]
 file = "options.txt"
 hash = "42af2644b6999a805d6d9c956bd0ac7f8e70c30a1e059771f2dc524e729f3b19"
 
