@@ -1,0 +1,12 @@
+name = "everycomp-1.21-2.11.64-neoforge"
+filename = "everycomp-1.21-2.11.64-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/GV6B3qaw/everycomp-1.21-2.11.64-neoforge.jar"
+hash-format = "sha512"
+hash = "d55ffc0a2c1962ca75ff76ae9963cf6797010258a42ac368b0a6ceef4f760634b83bb8b22f9fd2845f6e0afa8bb4834790e2a9b25904c51bec810639f643ee9c"
+
+[update.modrinth]
+mod-id = "eiktJyw1"
+version = "GV6B3qaw"

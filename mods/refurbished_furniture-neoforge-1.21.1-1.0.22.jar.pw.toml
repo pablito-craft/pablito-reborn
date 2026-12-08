@@ -1,0 +1,12 @@
+name = "refurbished_furniture-neoforge-1.21.1-1.0.22"
+filename = "refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+hash-format = "sha1"
+hash = "6c209e6b755ff26218efd55aedf2dea49183d29b"
+
+[update.curseforge]
+project-id = 897116
+file-id = 7473565

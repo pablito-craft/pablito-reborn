@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "icon.png"
+hash = "89e540ca43790a23aba45a4605355802f080bc4cb7a3039cb40e16ab4890b456"
+
+[[files]]
 file = "options.txt"
 hash = "42af2644b6999a805d6d9c956bd0ac7f8e70c30a1e059771f2dc524e729f3b19"
 
@@ -13,12 +17,36 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "b9f6a56acdb02a286de9aa06578dac5485656fb476adc819fb3c63dd49ad0785"
+
+[[files]]
+file = "config/amendments-client.toml"
+hash = "9b898addf7eb7214f6dd1799cee2ca487d57db6b17fa841b0633f50c75009dc0"
+
+[[files]]
+file = "config/amendments-common.toml"
+hash = "1e137cffec537553284459492858560cbec6f23810e22ca363b4dc8a7ec3ac70"
+
+[[files]]
 file = "config/appleskin-client.toml"
 hash = "6a3624ed584e6d2c4323957c3ca3d17bf2c01c7bbb73b9ee487378ff69d88aba"
 
 [[files]]
 file = "config/armorstatues-client.toml"
 hash = "02fa62a5e5de124174d2fe1e363d47e451d1b2969f7d8c228f36aba6dd329bd3"
+
+[[files]]
+file = "config/bakery-common.toml"
+hash = "c0599ec04c0720bdd91e4cc6f44935e6a25e2716fe67d8bfe2b5430381c30f8e"
+
+[[files]]
+file = "config/bakery-startup.toml"
+hash = "c62f058a470c29cbe0aa35b2cd2114e8bef9df97faa1b9a7d7352b61860e41c8"
+
+[[files]]
+file = "config/beachparty-common.toml"
+hash = "652e3ef889c34ddefd2ce7a97fdd118ceee29f261c7127c4533bf8400b105ff4"
 
 [[files]]
 file = "config/betteradvancements-client.toml"
@@ -33,12 +61,20 @@ file = "config/betterpingdisplay-client.toml"
 hash = "e3ea7a04c684bab4eccdf8dfd866cc01d041195fca88ef1dc19e9b0fbe0dc811"
 
 [[files]]
+file = "config/betterthirdperson-common.toml"
+hash = "b575252aa76d3d513d0fea882dfe41de1dca75bda6f93f1d773ff9660bede052"
+
+[[files]]
 file = "config/blurperfected.json"
 hash = "43dcab48a2e7ce8b1732e0369cc47425919e65986d1b3c140fa07905e4b9ef5f"
 
 [[files]]
 file = "config/boatiview-client.toml"
 hash = "b6250c32319a4dd71fc51558d181d9828afbeb5bcf23c1d3a73ab02cf4320358"
+
+[[files]]
+file = "config/candlelight-common.toml"
+hash = "62c8a6de97428e0b125183460d49d48110130e2c68dfa85c1fc9a3079fe39741"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -57,12 +93,20 @@ file = "config/chat_heads.json5"
 hash = "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503"
 
 [[files]]
+file = "config/cluttered-common.toml"
+hash = "351e6c8454e0402725160cb76eaf6d1c5cdf934b05346faad133596e2dcb82dc"
+
+[[files]]
 file = "config/comforts-common.toml"
 hash = "d1ff6e8f5aa2b77d6708b9d4a566d2de96e6f1ec594139742162b1dfdf92c476"
 
 [[files]]
 file = "config/comforts-server.toml"
 hash = "00097d03bb5a4016c869695ecce545a38391c7089d8bd9f80cd6feccbae9738e"
+
+[[files]]
+file = "config/companion-common.yaml"
+hash = "2befa1e8b4ecc7762943b51937b35f167cbf83d5b1be56f4d656e40e6a5cf5d1"
 
 [[files]]
 file = "config/configured-client.properties"
@@ -77,8 +121,32 @@ file = "config/connector.json"
 hash = "67bee06b2b321ed25e0d4e9b5bac7ab76c8ae76442de6caf11f463ce2ae1ac5e"
 
 [[files]]
+file = "config/continuity.json"
+hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
+
+[[files]]
+file = "config/connectorextras_energy_bridge-common.toml"
+hash = "2427c9e930e69fae4ffff0913608be1cd8076421a28dc721264f0366ec87e24d"
+
+[[files]]
+file = "config/crittersandcompanions-common.json5"
+hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
+
+[[files]]
 file = "config/cupboard.json"
 hash = "9168e98ef6f9cd59205a3ae7915cfa5cbfca5bc0d1dfd9839e25bb3eff96ac9d"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "16c71790deac2bbdea0099e39cdf8eb47b3dd7ef6337b69ba9fce793a1bf9674"
+
+[[files]]
+file = "config/cwb.json"
+hash = "1ee33320f192e8e292114228f0ebd8651f6111c928dafc3fa883c75ee25f52e5"
 
 [[files]]
 file = "config/durabilitytooltip-common.toml"
@@ -125,24 +193,88 @@ file = "config/etf_warnings.json"
 hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
+file = "config/equipmentcompare.toml"
+hash = "21646bc3e152458dc4edba1bc180b9f48abb2bf53c1004f279dec01ba602a038"
+
+[[files]]
+file = "config/everycomp-common.toml"
+hash = "0c9e53beefd9e8f6e081ee7f7283c66a870e0c41e5c4512cd508ae5aa01e5362"
+
+[[files]]
+file = "config/everycomp-client.toml"
+hash = "dc1196cd04118e0f52cc18a2bb3640b9f45f4f202ce96d5c6e40c5ee7b83b2ff"
+
+[[files]]
+file = "config/everycomp-entries.toml"
+hash = "5de8c290569a9cfdf5bf59c994589af9d29d82b5b45e8cd460c0c107fd690b6e"
+
+[[files]]
+file = "config/everycomp-hazardous.toml"
+hash = "690479feb778b02366b4def6f58586dca088b9472065a0a9d373101d66698ccd"
+
+[[files]]
+file = "config/explorerscompass-client.toml"
+hash = "482c9f241c7ba0f1492ee80ad7161a39eb93367a39fe6ff4d7d4be328ddce1ad"
+
+[[files]]
+file = "config/explorerscompass-common.toml"
+hash = "a0867628abd6f9e052a618e61cab635a2fc04f8b2cbf93419857ba8ecec21e25"
+
+[[files]]
 file = "config/extremesoundmuffler-client.toml"
 hash = "b71525fff3ed9cb368a48b6458884cf080ff3aed98c0be8edbf6cf144412776a"
+
+[[files]]
+file = "config/fabulous-furnished-client.json"
+hash = "70ee0bc1425b8b07407c1695dd36bd4ead0caca4862d981ac4e0a321948137c0"
 
 [[files]]
 file = "config/fallingtree.json"
 hash = "9704d03d869a866e68c5e783025c8720df6d35e3e76c56080e08e9bf6473a341"
 
 [[files]]
+file = "config/farm_and_charm-common.toml"
+hash = "ed08a52d8e15fa861dd61440c4a20d9caef0bf6de073e888d4e1cf599cb8252e"
+
+[[files]]
+file = "config/farm_and_charm-startup.toml"
+hash = "31a5fae0f2369ab56e8f09459a31e7d649788059fcd156e653849e5ca5f576ed"
+
+[[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
+
+[[files]]
+file = "config/foundation-common.toml"
+hash = "adaf274b358b45a73a4eba111f4e578b6f70994ee23b95eee19e21e311e8be93"
+
+[[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "eed94cb2decb46ddcf0b452e88aa9e668ace56cfece8e7139c0b5fc7f8340a49"
 
 [[files]]
 file = "config/fml.toml"
 hash = "cc127c6067eb9e23289edc1c774afd71456456eef06c688af6731a72d3bba5e5"
 
 [[files]]
+file = "config/furniture-common.toml"
+hash = "97886cffde2861e344841317c31985bc7dea2da568da64b13f6582fe47ea36c5"
+
+[[files]]
+file = "config/furniture-startup.toml"
+hash = "99c4fa0db67b8ef2997543cdf971af11d4bf45341bc3d9b33d9708189713d6cb"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
+
+[[files]]
+file = "config/immersivearmorhud-client.toml"
+hash = "7c1a6b8263a5baed6415e30604e44aac40c72382d1b7fc954f740a02c927ce1d"
+
+[[files]]
+file = "config/immersivelanterns-client.toml"
+hash = "2ab383821f5a58649a0fceefcc5127dbd19b8917077bf833c0e4cb1f9edd49f7"
 
 [[files]]
 file = "config/iris.properties"
@@ -165,6 +297,14 @@ file = "config/jeresources-common.toml"
 hash = "0634dbe9d480377d0bf6cd9f15549d156a7563fefd48d79c69a8214477418bf1"
 
 [[files]]
+file = "config/kiwi-client.yaml"
+hash = "d9def454899a78979c8ed8ee90a654691ef4ae62e0d3ccd3c5fcd3a5a2c23c35"
+
+[[files]]
+file = "config/kiwi-common.yaml"
+hash = "202b5a7ab19c1cfff344bd6546be24f8c10a3e92632551ca83ab636016e9d72f"
+
+[[files]]
 file = "config/lambdynlights.toml"
 hash = "fdd6958ff17541c8d1c891bd1602088bb6888f41229e966387a07311f32ec6d9"
 
@@ -183,6 +323,18 @@ hash = "0c85dc37f821745b87b3dd2d98b55092b672e3be7d408676eb2e755c7b1afd68"
 [[files]]
 file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
+
+[[files]]
+file = "config/moonlight-client.toml"
+hash = "1c23bf0db0bb6802628984ee3deb817c4157d14b977094146c17db8dc1a66941"
+
+[[files]]
+file = "config/moonlight-common.toml"
+hash = "ce17e22174f8d796e792c87dbe7c2cff8360686edfb59080adf905e26df144ea"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5"
 
 [[files]]
 file = "config/naturescompass-client.toml"
@@ -209,8 +361,28 @@ file = "config/particular-common.toml"
 hash = "66d8af53e05699943751ad9bc852f9aed0e43a45c1cf10350051273bcf5c9ced"
 
 [[files]]
+file = "config/pehkui-client.toml"
+hash = "d6a05a680afa06a7de77bee6d147ae5a629693843d53ca22600fcd17fbc87111"
+
+[[files]]
+file = "config/pehkui-common.toml"
+hash = "22981c471442655695fab8120f105faa765a067b39782ef162743bfb7ec03b64"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "905f3e33db44b60dcf842518465165a3f0608fea3c159e2af900d22a195d3854"
+
+[[files]]
+file = "config/refurbished_furniture.client.toml"
+hash = "4f1a5223024ed65213ddb62c3d4f0a80584a0a94f4f9a6028f76dad8865f70a2"
+
+[[files]]
 file = "config/resourceful-config-web.json"
 hash = "635b5a7c0add70ca82a8e686f9916fcc6ebdd9e2286966a5bdc16f7df8a50f4a"
+
+[[files]]
+file = "config/sawmill-common.toml"
+hash = "556d3f9c456c99add4389300099b5e0972665774c70b12b48ef3a714420c156a"
 
 [[files]]
 file = "config/scholar-client.toml"
@@ -223,6 +395,14 @@ hash = "47705e0f5fd17c7ae719270878b5f701c846fd28e289755bd9d13153b9e82386"
 [[files]]
 file = "config/seasonhud-client.toml"
 hash = "9bfc5899cf25a8916a5127dbfecbe6a9f72080db41f7c727b2f3bddf643355d9"
+
+[[files]]
+file = "config/simplehats.json"
+hash = "ef023c7f0d6c273b463f595c62145afab8f3b65b43b0b3304e3da5e9355cb5dc"
+
+[[files]]
+file = "config/simplehats.json5"
+hash = "7a40d316646f95ce8f14a53584eb0bfa603833d45fd63695d15e2c4d3045ecd1"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -243,6 +423,10 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "5b36aeb152da44539b205ccf3e87f0edf46079f7be97aa677bf53c2f370d62d9"
 
 [[files]]
 file = "config/sootychimneys-client.toml"
@@ -273,6 +457,18 @@ file = "config/structure_layout_optimizer.jsonc"
 hash = "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579"
 
 [[files]]
+file = "config/supplementaries-client.toml"
+hash = "e901c5c0af103cc283ac9e1012f63b4b3933efdc3ad2f39b4a56b410bae39b3b"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "33732e6ecde83eae98ac747cb79379a06286e51847bcb3b97e261000d9b9283a"
+
+[[files]]
+file = "config/suppsquared-common.toml"
+hash = "c1a86ed0860814352417574dc8171924bc52ac9d3e89f7fd3efa0bbbac58253c"
+
+[[files]]
 file = "config/terrablender.toml"
 hash = "499d188162ddcf7fcf450cdcdc96bd41ac582501ecad5ed4a74dd9ed6b01990a"
 
@@ -283,6 +479,14 @@ hash = "e206fb54c03e7d6c3c4661cf2e01b7c704b3265f9200cb382e5ed6aba2c18fb3"
 [[files]]
 file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+
+[[files]]
+file = "config/travelersbackpack-client.toml"
+hash = "2f0dc1418bb476b227854d400d2d34156f5e965ca9676001a511a08cc7c13fdc"
+
+[[files]]
+file = "config/travelersbackpack-common.toml"
+hash = "961a398de15c5db5ce71a268f00d50d1a668b64bd09797501ce157b649362e82"
 
 [[files]]
 file = "config/trender.json"
@@ -305,6 +509,10 @@ file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
+file = "config/zeta-common.toml"
+hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
+
+[[files]]
 file = "config/zfastnoise.mixin.properties"
 hash = "99f95473605547d38d960da95303a7f96cf607fd2012060b49ffda8390e9139f"
 
@@ -316,6 +524,11 @@ metafile = true
 [[files]]
 file = "mods/ArmorStatues-v21.1.0-1.21.1-NeoForge.jar.pw.toml"
 hash = "6367aef22cabccf224a431985aa80607de1ca6435722cf0c5d40fdbfafa4bc9d"
+metafile = true
+
+[[files]]
+file = "mods/AureljPaintings-1.0.5-1.21.x-neoforge.jar.pw.toml"
+hash = "bfd33dd8ac71b60dea26724f23eaa899fdef3b895b9a4eaa1dcc26303132cea8"
 metafile = true
 
 [[files]]
@@ -339,6 +552,11 @@ hash = "dd12c5ebe1fd4f25c35aa472c58447fd0d36029aa750cb342efd2a6405902f35"
 metafile = true
 
 [[files]]
+file = "mods/BetterThirdPerson-neoforge-1.9.0.jar.pw.toml"
+hash = "ab0cdc30c62e5d3f0bf60bbeffa54db270a7a6abf05a43fc11c74b1c4722d6ad"
+metafile = true
+
+[[files]]
 file = "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar.pw.toml"
 hash = "859fcc1029837d72e56132f8ce4dc1e99aa67c108ec360ccaaa40295d881e467"
 metafile = true
@@ -351,6 +569,16 @@ metafile = true
 [[files]]
 file = "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar.pw.toml"
 hash = "24c1a3885c474835bd4e3853cf503e5006dea6c8993cf6d7fa46735b938856aa"
+metafile = true
+
+[[files]]
+file = "mods/Companion-1.21.1-NeoForge-6.3.1.jar.pw.toml"
+hash = "63a56b1f9fcdd9be71ec99681e7b332fada46e29dde91fe28be8fb2991c5eb97"
+metafile = true
+
+[[files]]
+file = "mods/ConnectorExtras-1.12.1+1.21.1.jar.pw.toml"
+hash = "7658f271cf9d4cec42ef1d99dac6c4f16fccad1e5c39ef696791b5cf1a221115"
 metafile = true
 
 [[files]]
@@ -384,8 +612,23 @@ hash = "365d6de952e562cd1484b5bcf7a6a8f4d7db9ded782cc82391a4242cf20695eb"
 metafile = true
 
 [[files]]
+file = "mods/EquipmentCompare-1.21.1-neoforge-1.3.13.jar.pw.toml"
+hash = "993e21de040479e94a609c4b8bdda681bad63728a0240e0e92405973225d8ce8"
+metafile = true
+
+[[files]]
+file = "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar.pw.toml"
+hash = "9a3db208196efe0b639f3c6a381dd869224871c6a0d2f14b15becc65822f2468"
+metafile = true
+
+[[files]]
 file = "mods/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar.pw.toml"
 hash = "87489b269b7e134b28730b2575a9447f0518a8e1bed65d0157c16f59d5de4c65"
+metafile = true
+
+[[files]]
+file = "mods/FF-1.21.1-beta-0.2.1.jar.pw.toml"
+hash = "a8b450af91fa19e70d53fb1aa102f493deb933d1d8903d0ad090113feed200d6"
 metafile = true
 
 [[files]]
@@ -396,6 +639,11 @@ metafile = true
 [[files]]
 file = "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar.pw.toml"
 hash = "efc7fc6b64ae6289f925f230b579ef698322f42a97a30c1b5dc1adeb98a97e17"
+metafile = true
+
+[[files]]
+file = "mods/From-The-Fog-1.21-1.21.1-v1.9.4-Forge-Fabric.jar.pw.toml"
+hash = "21b9c16de851de57b7c93a3941ac1dd9bc9c7aa0865a6f964782ebfc71549afc"
 metafile = true
 
 [[files]]
@@ -429,6 +677,11 @@ hash = "69328bee2948b613cd68f4ca1f45967381ef0666e42656a37e53656ea36745f8"
 metafile = true
 
 [[files]]
+file = "mods/Kiwi-1.21.1-NeoForge-15.8.9.jar.pw.toml"
+hash = "0126ae4cd988e1b3dfb0e204827eefd728fbc68768493e63f85a987cbe042205"
+metafile = true
+
+[[files]]
 file = "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar.pw.toml"
 hash = "064a7de16b69dd325a610d2ae66207fe1c85cbfc40ab9169b11f0a0168113711"
 metafile = true
@@ -436,6 +689,16 @@ metafile = true
 [[files]]
 file = "mods/LongerChatHistory-neoforge-1.7.jar.pw.toml"
 hash = "73fedd017d6be945345cfe14d198e71b67cedaf21525680665310646e1764dbe"
+metafile = true
+
+[[files]]
+file = "mods/Mekanism-1.21.1-10.7.19.85.jar.pw.toml"
+hash = "5e35791c77eae0815f6bc943276a60ca89e27e921eda6ab9517c2beca7a02271"
+metafile = true
+
+[[files]]
+file = "mods/MekanismGenerators-1.21.1-10.7.19.85.jar.pw.toml"
+hash = "5f51135231eec3f023f1650114247e5f1e69699d72f28ab021383f60dd8d733f"
 metafile = true
 
 [[files]]
@@ -464,8 +727,23 @@ hash = "8d9842f0b53c79dfeb3162fc4346e546bdc76d3fb64a3f6325f2ec47684b9379"
 metafile = true
 
 [[files]]
+file = "mods/Pehkui-3.8.3+1.21-neoforge.jar.pw.toml"
+hash = "6dc5dc5db7952e8bab80a53b613da43c48966e6e6865c97f8939f0d9a2ddb4a2"
+metafile = true
+
+[[files]]
 file = "mods/Prism-1.21.1-neoforge-1.0.11.jar.pw.toml"
 hash = "bbc0616e2d4ef42094049852f1bda2612c946a87e5a4efd41ab713876a1f8d25"
+metafile = true
+
+[[files]]
+file = "mods/ProjectE-1.21.1-PE1.1.0.jar.pw.toml"
+hash = "eb18f1404a56246320fc91ba9a2961fe7ea800373f5406628e02ff432bcc0858"
+metafile = true
+
+[[files]]
+file = "mods/Quark-4.1-489.jar.pw.toml"
+hash = "4b76c55349b2d3e651859a36a920efe4723f7d138d7f25a24b1aeeae32b2e2f7"
 metafile = true
 
 [[files]]
@@ -509,6 +787,16 @@ hash = "5b30333768b54c2f337b70b782dd57572f3276a605ecb9760abc3ca582f19507"
 metafile = true
 
 [[files]]
+file = "mods/Zeta-1.1-41.jar.pw.toml"
+hash = "94bbfbabd88465f0701f9c81cd10a5a82f17c3a962f3b4444c7358a37692e9c2"
+metafile = true
+
+[[files]]
+file = "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.jar.pw.toml"
+hash = "d0adef2cb425065c74666a83fbcb5143ebd335cf9248194279f6faf3bdd467c6"
+metafile = true
+
+[[files]]
 file = "mods/almanac-neoforge-1.21.1-1.26.11.1.jar.pw.toml"
 hash = "1bba4c20351414c86c399cc1292ff89e17ffde3384bb8b1ce4fd39e93c547cbb"
 metafile = true
@@ -519,6 +807,16 @@ hash = "4c32b96c8a44ad5d00db839b229becc9aa1f6efb71315b732edccfcc68046907"
 metafile = true
 
 [[files]]
+file = "mods/amendments-1.21-2.3.5-neoforge.jar.pw.toml"
+hash = "c726e9c47fcf5b7fb0fb555ca0928dc6cf82b4f69baa855a1b64ac718a8deb59"
+metafile = true
+
+[[files]]
+file = "mods/another_furniture-neoforge-4.0.3.jar.pw.toml"
+hash = "10492821682930002298014427d8a3181cc843b0461fdb3f95238008995a7a22"
+metafile = true
+
+[[files]]
 file = "mods/appleskin-neoforge-mc1.21-3.0.9.jar.pw.toml"
 hash = "e9bcaea8907d4bbf336078b1faae4e8bb70eaeeea1178bc3639ac00672a441db"
 metafile = true
@@ -526,6 +824,16 @@ metafile = true
 [[files]]
 file = "mods/architectury-13.0.12-neoforge.jar.pw.toml"
 hash = "90e6d757d32f00c01bf8c2a7170f75869dffd49726b7f3ac6d9ab53d55ed9d10"
+metafile = true
+
+[[files]]
+file = "mods/athena-neoforge-1.21.1-4.0.6.jar.pw.toml"
+hash = "9daa46fd0a20c90011427f996c248b3d63915d81e5c9d5993db92286c24f7337"
+metafile = true
+
+[[files]]
+file = "mods/atmospherics-2.6.5-mc-1.21.1.jar.pw.toml"
+hash = "0cb59456553aba3c20f3381124333297c877ea22cad3b3f14595c2e3f8c0b0b6"
 metafile = true
 
 [[files]]
@@ -541,6 +849,11 @@ metafile = true
 [[files]]
 file = "mods/bbe-neoforge-1.3.4+mc1.21.1.jar.pw.toml"
 hash = "244fd22bd1c949eaae781df392587c6c12819365e1a697f4c228f28f3858b9f8"
+metafile = true
+
+[[files]]
+file = "mods/biolith-neoforge-3.0.14.jar.pw.toml"
+hash = "50d2ef3b3aa2aa663738bb8901675f18502bf6df6befa1964b0fe6097126b810"
 metafile = true
 
 [[files]]
@@ -574,6 +887,11 @@ hash = "a1bc9755a684027a3e23f89debff4f2589dcc8f55a529da106ed6a7e4217013f"
 metafile = true
 
 [[files]]
+file = "mods/chipped-neoforge-1.21.1-4.0.2.jar.pw.toml"
+hash = "ebd099303314848b80e1961ddcc6bd21806e0f90e17fe48533d0c61693fdc158"
+metafile = true
+
+[[files]]
 file = "mods/cleancut-neoforge-1.21.1-8.1.0+1.21.1.jar.pw.toml"
 hash = "5d156df82f077ab257964f23486b620a2b976a8e357afef6e6183ee39b926035"
 metafile = true
@@ -581,6 +899,11 @@ metafile = true
 [[files]]
 file = "mods/cloth-config-15.0.140-neoforge.jar.pw.toml"
 hash = "7e7ed5d9d35da217ea7b803581ac9e8e908e661030e8e32db7dfc826b5a3b95b"
+metafile = true
+
+[[files]]
+file = "mods/cluttered-[NeoForge]-3.0.3-1.21.1.jar.pw.toml"
+hash = "818ec6aeea6698cb1f88d555a4969892af64870fd82adde85ef8398c589a2a4f"
 metafile = true
 
 [[files]]
@@ -621,6 +944,26 @@ file = "mods/cupboard-1.21.1-4.2.jar"
 hash = "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
 
 [[files]]
+file = "mods/crittersandcompanions-neoforge-1.21.1-2.7.0.jar.pw.toml"
+hash = "4296bb88969515f8b14b36a159a3c8014f6a35ff49c02e21807725a77ed5694d"
+metafile = true
+
+[[files]]
+file = "mods/curios-neoforge-9.6.1+1.21.1.jar.pw.toml"
+hash = "ca54c9acbded09a071936f5b37092813b8d268cd84fb183261d79cab679082ba"
+metafile = true
+
+[[files]]
+file = "mods/cwb-5.0.0+1.21.0.neoforge.jar.pw.toml"
+hash = "787efb7768b109e2075f6780c006efb9111f2d73d07a0ff5dc9949ffd3b3d36d"
+metafile = true
+
+[[files]]
+file = "mods/darkpaintings-neoforge-1.21.1-21.1.7.jar.pw.toml"
+hash = "18b82e97065a7f2b500d97d18d098172496d9cf5471ead10a5b8a8e84b854bd1"
+metafile = true
+
+[[files]]
 file = "mods/durabilitytooltip-1.2.0-neoforge-mc1.21.jar.pw.toml"
 hash = "bc542b3054146ae6cbfc214ce484f2759f4cc9dd08a054621c5ce35b7acb8f7b"
 metafile = true
@@ -656,6 +999,16 @@ hash = "3ddf03259e85a426ea1d4efcd7f3dc6f8943c9db7af9c0803fa65e983463437d"
 metafile = true
 
 [[files]]
+file = "mods/everycomp-1.21-2.11.64-neoforge.jar.pw.toml"
+hash = "89625ce2ffa3c5a9327e3bc42cbfcff485f818a8cdf576854ba2fcaedd2e9c18"
+metafile = true
+
+[[files]]
+file = "mods/fairylights-neoforge-1.21.1-1.2.4.jar.pw.toml"
+hash = "212b8f2685fb093b45f0b144c0c1171ca0648ccb248c35b99a35a2109625e876"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore-7.0.3-neoforge.jar.pw.toml"
 hash = "44838ebd6cb559b6bab9eb9a1574b0dbe84729bb2f3f90eb6f6564aca4ca9914"
 metafile = true
@@ -663,6 +1016,21 @@ metafile = true
 [[files]]
 file = "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar.pw.toml"
 hash = "61ea62cf985b17d7f20f302575c3be5a5f9b884b5e7dfe52d47b865802b6b7e0"
+metafile = true
+
+[[files]]
+file = "mods/framework-neoforge-1.21.1-0.13.11.jar.pw.toml"
+hash = "ba5b0080712acbdf889ed7051d61aed68cd0fab3ddaafc88b19307694b82549f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-neoforge-2101.1.41.jar.pw.toml"
+hash = "12620986ba8c3fb4261a52b81023766779d22366325d48f28bd2184600d7672e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-neoforge-2101.1.12.jar.pw.toml"
+hash = "20ab1c331f317f211bd77d8f6272c30f0c9f3b2240a8b4708cfbb55951bf9559"
 metafile = true
 
 [[files]]
@@ -676,12 +1044,32 @@ hash = "2de79a0aa925fae792f30bdc2e4ee77f571b6568cee74ce932fbd61a91585071"
 metafile = true
 
 [[files]]
+file = "mods/geckolib-neoforge-1.21.1-4.9.6.jar.pw.toml"
+hash = "bffb4619d9a1b16ab2842a8d5caea8ce05660940cc130005b4ef1d0f42adf02f"
+metafile = true
+
+[[files]]
 file = "mods/gpumemleakfix-1.21-1.8.jar"
 hash = "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931"
 
 [[files]]
+file = "mods/handcrafted-neoforge-1.21.1-4.0.3.jar.pw.toml"
+hash = "43368fb0cb80aa2ea67f2d134e8f8609568b050415c1e69518ff9f7f07801102"
+metafile = true
+
+[[files]]
 file = "mods/highlight-neoforge-1.21-3.0.0.jar.pw.toml"
 hash = "75b43a7cfd3db3baa9d04a90c5e9945f61edfaaa418cedc6c8598276c6981831"
+metafile = true
+
+[[files]]
+file = "mods/immersivearmorhud-neoforge-1.0.1-1.21.1.jar.pw.toml"
+hash = "b6139c93ba4ab278d01a84d5a5301da4f95f7804f9575166d92f1671c5520750"
+metafile = true
+
+[[files]]
+file = "mods/immersivelanterns-neoforge-1.0.6-1.21.1.jar.pw.toml"
+hash = "e3d4c69a7b52d7ab5e5246dc901e95711f91d3e94b140099cc41be6235245d71"
 metafile = true
 
 [[files]]
@@ -710,6 +1098,36 @@ hash = "e7f9faae4e51b2a358d2c6d0203a41335af61775fd11bdace71f7d391d61b57f"
 metafile = true
 
 [[files]]
+file = "mods/letsdo-bakery-neoforge-2.1.12.jar.pw.toml"
+hash = "48b98f9f3b31b4a2c7e264c604f4d407d2be85c370253d89c3e4397e49ca292a"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-beachparty-neoforge-2.1.5.jar.pw.toml"
+hash = "00cabb36ce857ed1e52a146a7c1707ad1dccadc34e50f3ee57ca1b649aa8bc60"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-candlelight-neoforge-2.1.16.jar.pw.toml"
+hash = "f78bfc0ec6da110a68e0b83af1f01d9540a8246d6c9e6d8e7c3fbf2059c2cd8f"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-farm_and_charm-neoforge-1.1.30.jar.pw.toml"
+hash = "40b68e3c36de21967457ac337737853e0a7d6632f57f99a01e2617b328e57ae7"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-foundation-neoforge-1.1.0.jar.pw.toml"
+hash = "d09087d9d98d27a72236ddc5f9c238bd2a85cb2538b668f49b7b6e663794fbae"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-furniture-neoforge-1.1.11.jar.pw.toml"
+hash = "8f1f4e57ae09675007e53388129203fa9ebc164c9671a8550fd64643b16c6f84"
+metafile = true
+
+[[files]]
 file = "mods/lib-5555ff-v1.0.1+mc1.21.1.jar.pw.toml"
 hash = "a99f4d596e1607744fa47edd7021c44580eb88098515c99639d6a4f0aa75fcd3"
 metafile = true
@@ -717,6 +1135,11 @@ metafile = true
 [[files]]
 file = "mods/lithium-neoforge-0.15.4+mc1.21.1.jar.pw.toml"
 hash = "4125041c18a722a9cf8b4a4fa480727ca8cacd8c072178fa72db5d86c9f3857f"
+metafile = true
+
+[[files]]
+file = "mods/ls_spooky_paintings-2.1.1-neoforge-1.21.1.jar.pw.toml"
+hash = "d2714733c202109e1c8da6c844571b5311a1054ca3d4df4bbf8c712007586a65"
 metafile = true
 
 [[files]]
@@ -760,6 +1183,16 @@ hash = "a09362c5f16ddde8d3e8c62e0a7a4296977122ea59a5e07abb5aff84e44a30ce"
 metafile = true
 
 [[files]]
+file = "mods/moonlight-1.21.1-3.9.3-neoforge.jar.pw.toml"
+hash = "93fa1eb7dfb68dcc475c5f3822746470b468ede4f03eb3b8cf3bac859b826188"
+metafile = true
+
+[[files]]
+file = "mods/moreculling-neoforge-1.21.1-1.0.11.jar.pw.toml"
+hash = "027c2d5446399b79764c80f986f7e4c8e6b4ec6b623c3bc96c932906e19264e8"
+metafile = true
+
+[[files]]
 file = "mods/nerb-neoforge-0.6.2.1+1.21.1.jar.pw.toml"
 hash = "0c925e38b62363d174ec425d95778d85a4791ec7ff9f2766c50ee95108d9c543"
 metafile = true
@@ -777,6 +1210,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar.pw.toml"
 hash = "43780b4ee019a137f86a37e67ec74afd7c5a9156e152178732e6a36a929262a7"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar.pw.toml"
+hash = "6483f77595e3e27731364f35048e77eae681b7377db86435074d6335610f55da"
 metafile = true
 
 [[files]]
@@ -830,8 +1268,23 @@ hash = "c048c514a75b7298cefc6e890b4a802f0a4937bab0295445df9155013cff5d1a"
 metafile = true
 
 [[files]]
+file = "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar.pw.toml"
+hash = "5073351da346d1f4ad7f2e579755b52e739e9daa809e33cea701fe5a56950c83"
+metafile = true
+
+[[files]]
 file = "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar.pw.toml"
 hash = "8e683396723120272ba7ea0cb4cda69e91ebdeea7f1eaaf929dfa572904761a0"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-neoforge-1.21-3.0.12.jar.pw.toml"
+hash = "37498aedf86bff03348318bf037e69492d3e6ed470f5e815d38d56553840150a"
+metafile = true
+
+[[files]]
+file = "mods/sawmill-1.21-1.9.3-neoforge.jar.pw.toml"
+hash = "e7c1b2b52b07562918b99dc62f7a91db07b373a2e69254ddb66f0ef7e8285b54"
 metafile = true
 
 [[files]]
@@ -847,6 +1300,16 @@ metafile = true
 [[files]]
 file = "mods/scholar-neoforge-1.21.1-1.2.11.jar.pw.toml"
 hash = "e9822824f58b031165bcd6bcdbf31a7eefd14e089d01f2779260087b745190d8"
+metafile = true
+
+[[files]]
+file = "mods/simplehats-neoforge-1.21.1-0.4.1.jar.pw.toml"
+hash = "6be874d087112f3a4c5bafd6502af1294ac976e48ec4a627bb50f68fd0631649"
+metafile = true
+
+[[files]]
+file = "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar.disabled.pw.toml"
+hash = "29704d1309af48385873d2323aeab71855b7bfee8af4cccb50ae266977ae82bc"
 metafile = true
 
 [[files]]
@@ -872,6 +1335,11 @@ metafile = true
 [[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar.pw.toml"
 hash = "9872a3c76d4bbdf168c2b921afaa1b41e097154a5ace68d82a735192695aa03a"
+metafile = true
+
+[[files]]
+file = "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar.pw.toml"
+hash = "8ea83d2f8ae836d99ce1d8781be921fa50bc6cf35e185c40d615d8a8002eb2df"
 metafile = true
 
 [[files]]
@@ -910,6 +1378,16 @@ hash = "2754d1c293255e87916ac8a903dcc304a5733a3af580192c0b7b79be730c42b8"
 metafile = true
 
 [[files]]
+file = "mods/supplementaries-1.21.1-4.1.4-neoforge.jar.pw.toml"
+hash = "df665f84c6a71ddb1b96aac2aafda1b854b258a7a0fc807f30211b917cee7c2d"
+metafile = true
+
+[[files]]
+file = "mods/suppsquared-neoforge-1.21-1.2.18.jar.pw.toml"
+hash = "50f50ed30a2c122921d1b3318369ee2e032e547214704bd1a24952b8acf1c81b"
+metafile = true
+
+[[files]]
 file = "mods/t_and_t-fabric-neoforge-1.13.11.jar.pw.toml"
 hash = "600fdc0b8461fe2b2ec96f04c1ea92679df9d8bec12cb237f4de16c84f41cc40"
 metafile = true
@@ -925,8 +1403,33 @@ hash = "a4fb1e0314f7b130df61153e9bad8a19b6ef2ab6cae87f36f6b3df07dac32fa2"
 metafile = true
 
 [[files]]
+file = "mods/travelersbackpack-neoforge-1.21.1-10.1.42.jar.pw.toml"
+hash = "2ded16e54da97aad24f429f1951d3556859cc8a50f0f921ce0c663776077b9a9"
+metafile = true
+
+[[files]]
+file = "mods/txnilib-neoforge-1.0.24-1.21.1.jar.pw.toml"
+hash = "606d87b9cb13a5c52056b14197525cf7efcba03aff1f5437a64a035c64b1cbdf"
+metafile = true
+
+[[files]]
+file = "mods/unchipped-1.21-1.2.jar.pw.toml"
+hash = "ab382778498216e9945c30f4bdb78fe9aa824c05e743afb734293e8f6f68d046"
+metafile = true
+
+[[files]]
 file = "mods/underlay-1.0.5-neoforge-mc1.21.1.jar.pw.toml"
 hash = "1b1483d797bc6223e5a35c27142970b0a77fa2bac615766be153e03bd3e2a0da"
+metafile = true
+
+[[files]]
+file = "mods/unusual_furniture-2.0.7+1.21.1-neoforge.jar.pw.toml"
+hash = "87b977abb10b1538a315de735f35c3f5f1819163222e6a9c8d531b4829d5c08d"
+metafile = true
+
+[[files]]
+file = "mods/whimsy_deco-1.3-1.21.1.jar.pw.toml"
+hash = "9722fdd25d7f84e10ffaf24729229cf164fcf93f7dee1a55f4aaf587fdd604f8"
 metafile = true
 
 [[files]]
@@ -970,8 +1473,32 @@ file = "config/NoChatReports/README.md"
 hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
+file = "config/Mekanism/client.toml"
+hash = "5a3febd891fbed6961403ad21b32ff89e7165fdb2c5e82c43d6d5fc2d99b7cc0"
+
+[[files]]
+file = "config/Mekanism/common.toml"
+hash = "135c4f3482c6581b8d48843a004a88e15389c4932540d19560fb2ed11f5c5803"
+
+[[files]]
+file = "config/Mekanism/startup.toml"
+hash = "97f1eccffa97ae4b0638fa14314b214f7884f12b45ce1188b05b4f9c02bdeca2"
+
+[[files]]
+file = "config/ProjectE/client.toml"
+hash = "956ff6653ab0cf9d1c5d2f174b2ccdb5bbed229a7dc9708f03e45b41a531cb0a"
+
+[[files]]
+file = "config/ProjectE/common.toml"
+hash = "46b4f53eb479672ac9836dccbd669d54f7b948766637aa48305ca3c953cd0e85"
+
+[[files]]
 file = "config/almanac/almanac.json5"
 hash = "74f858bad679e77d95b71631286b01564f116c65da8b2e1ab889099f03cae0d7"
+
+[[files]]
+file = "config/ambientfog/biome_fog.json"
+hash = "f85019d5d8322e62bac11704542e842b417d3671c39dc8ef58f6313f8057b500"
 
 [[files]]
 file = "config/biomesoplenty/gameplay.toml"
@@ -1254,12 +1781,36 @@ file = "config/attributefix/minecraft/zombie.spawn_reinforcements.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
 [[files]]
+file = "config/cristellib/bakery/structure_placement_config.json5"
+hash = "7c2eede09f9a2cf82bb4022fc94f08cd1e4e498210a42d3efa309ac027ae81e7"
+
+[[files]]
+file = "config/cristellib/bakery/structure_toggle_config.json5"
+hash = "a4d570547934ef24481b91637c8b6e838b1a797eae231852fb3895a87e309d82"
+
+[[files]]
 file = "config/cristellib/mr_tidal_towns/structure_placement_config.json5"
 hash = "d7caec0f12977a4c1a3c949da2f76f1db88ddb8f132f0405507a013c683858f4"
 
 [[files]]
 file = "config/cristellib/mr_tidal_towns/structure_toggle_config.json5"
 hash = "62b1205df5e50d83906c36dfc72b6483935c947b41d3c1d53cf59cac703855ac"
+
+[[files]]
+file = "config/cristellib/supplementaries/structure_placement_config.json5"
+hash = "5bf7dd3121a172ab0209680d384a08008d5a2469f59e40178c8db110c5ce52f0"
+
+[[files]]
+file = "config/cristellib/supplementaries/structure_toggle_config.json5"
+hash = "1715fab1db080ca0bd264dce0cb2f8de8218d6e2989d085b0a3cb72b0f8c6225"
+
+[[files]]
+file = "config/cristellib/watching/structure_placement_config.json5"
+hash = "57963275d45ab54f9c014c1e430a87a9744f078f01a1937a2fdd9728f55dee64"
+
+[[files]]
+file = "config/cristellib/watching/structure_toggle_config.json5"
+hash = "1c35ae14f664abe964eeb984da4bb529314bf513b7c8f49e5ae3b98a836263ed"
 
 [[files]]
 file = "config/nerb/compat/emi.yaml"
