@@ -1,0 +1,12 @@
+name = "modder_name_lib-1.21.1-neoforge-2026.08.31"
+filename = "modder_name_lib-1.21.1-neoforge-2026.08.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zSoTsKbP/versions/4cucQofW/modder_name_lib-1.21.1-neoforge-2026.08.31.jar"
+hash-format = "sha512"
+hash = "42f1888cfcda84293c1aaef1d91eed2055efe8d29f438fe85fa153156133882b195f5b2a4cb3e3174c887dee412e239453134ee20ae0fb221e25f434261b4bef"
+
+[update.modrinth]
+mod-id = "zSoTsKbP"
+version = "4cucQofW"

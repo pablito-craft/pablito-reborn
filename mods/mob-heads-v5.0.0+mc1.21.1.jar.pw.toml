@@ -1,0 +1,12 @@
+name = "mob-heads-v5.0.0+mc1.21.1"
+filename = "mob-heads-v5.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/82uI0waE/versions/2GFyu40l/mob-heads-v5.0.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "1740f0b4e55d1e86421e6e64af16a22b3c2577976e796149a95439df8b670dcabb019ee0a54b558f4c0cbf48698fd8c58313cb33e97e5d46f6918586c938a99a"
+
+[update.modrinth]
+mod-id = "82uI0waE"
+version = "2GFyu40l"

@@ -1,0 +1,13 @@
+name = "[1.21.1] Pablito: Reborn"
+author = ""
+pack-format = "packwiz:1.1.0"
+version = "0.0.2"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9108f7e59e1069191b81f49a352c00fc4a24532f5d5c55f36951d24bea2f8a14"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

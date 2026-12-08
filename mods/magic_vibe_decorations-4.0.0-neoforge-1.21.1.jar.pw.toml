@@ -1,0 +1,12 @@
+name = "magic_vibe_decorations-4.0.0-neoforge-1.21.1"
+filename = "magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MPAgKQOE/versions/P2sApcmi/magic_vibe_decorations-4.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "c5921aeb2bf8a6bc02b4882efa181302c287acd53d706b34fb93e6856611e57cbdb1e3c63373c6adbd6bb35a16200780cf2413b86e2076924e2083dc6285a814"
+
+[update.modrinth]
+mod-id = "MPAgKQOE"
+version = "P2sApcmi"
